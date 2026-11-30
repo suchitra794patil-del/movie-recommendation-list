@@ -1,1 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+    <header>
+        <h1>🎬 Movie Recommendation List</h1>
+        <p>Discover and organize your favourite movies!</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Add a Movie</h2>
+
+            <input type="text" id="movieName" placeholder="Movie name">
+
+            <input type="text" id="movieGenre" placeholder="Genre">
+
+            <input type="number" id="movieRating" placeholder="Rating (1-10)" min="1" max="10">
+
+            <button onclick="addMovie()">Add Movie</button>
+        </section>
+
+        <section class="movie-section">
+            <h2>My Movies</h2>
+            <div id="movieList"></div>
+        </section>
+
+        <section class="recommendation-section">
+            <h2>Movie Recommendations</h2>
+            <button onclick="recommendMovies()">Get Recommendations</button>
+            <div id="recommendationList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
